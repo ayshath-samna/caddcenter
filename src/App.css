@@ -1,0 +1,8 @@
+/* Global CSS Reset / Overrides can go here if distinct from Tailwind */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
